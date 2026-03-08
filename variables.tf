@@ -1,21 +1,21 @@
 variable "project" {
     type = string
-    default = {}
+    
 }
 
 variable "environment" {
     type = string
-    default = {}
+    
 }
 
 variable "sg_name" {
     type = string
-    default = {}
+   
 }
 
 variable "vpc_id" {
     type = string
-    default = {}
+    
 }
 
 variable "sg_tags" {
